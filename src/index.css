@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Marck+Script&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-script: "Marck Script", cursive;
+  
+  --color-pastel-blue: #e0f2fe;
+  --color-soft-blue: #bae6fd;
+  --color-deep-blue: #0369a1;
+}
+
+body {
+  @apply bg-[#f8fafc] text-slate-800 font-sans antialiased overflow-x-hidden;
+}
+
+.serif {
+  @apply font-serif;
+}
+
+.script {
+  @apply font-script;
+}
